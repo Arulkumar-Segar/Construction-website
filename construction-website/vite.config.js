@@ -8,4 +8,9 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: '/Construction-website/',
+  
 })
+
+
+
