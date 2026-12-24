@@ -1,0 +1,80 @@
+
+.quote-section {
+  padding: 80px 8%;
+  background: #f4f5f7;
+}
+
+.quote-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.quote-info h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.quote-info p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.quote-info h3 {
+  color: #f5a623;
+  font-size: 24px;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.quote-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.quote-form button {
+  padding: 15px;
+  background: #f5a623;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.quote-form button:hover {
+  background: #222;
+}
+
+@media (max-width: 768px) {
+  .quote-container {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-info h2 {
+    font-size: 30px;
+  }
+}

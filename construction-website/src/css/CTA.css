@@ -1,0 +1,111 @@
+
+.cta-section {
+  position: relative;
+  padding: 100px 7%;
+  background-image: url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.cta-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-content {
+  max-width: 750px;
+  color: white;
+}
+
+.cta-content span {
+  color: #f5a623;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.cta-content h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.cta-content p {
+  font-size: 16px;
+  color: #ddd;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cta-buttons a {
+  padding: 17px 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cta-primary {
+  background: #f5a623;
+  color: white;
+}
+
+.cta-primary:hover {
+  background: white;
+  color: #222;
+}
+
+.cta-secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.cta-secondary:hover {
+  background: white;
+  color: #222;
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 70px 6%;
+    background-attachment: scroll;
+  }
+
+  .cta-content h2 {
+    font-size: 34px;
+  }
+
+  .cta-content p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-buttons a {
+    justify-content: center;
+  }
+}

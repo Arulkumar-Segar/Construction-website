@@ -1,0 +1,151 @@
+
+.about-section {
+  padding: 100px 7%;
+  background: #fff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* IMAGE */
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.experience-box {
+  position: absolute;
+  right: -25px;
+  bottom: 35px;
+  background: #f5a623;
+  color: white;
+  padding: 25px 35px;
+  text-align: center;
+}
+
+.experience-box h2 {
+  font-size: 42px;
+  font-weight: 900;
+}
+
+.experience-box p {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* CONTENT */
+
+.section-label {
+  color: #f5a623;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.about-content h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  color: #222;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.about-description {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* POINTS */
+
+.about-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.about-point {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-point p {
+  font-size: 13px;
+  color: #555;
+}
+
+.check-icon {
+  color: #f5a623;
+  font-size: 14px;
+}
+
+/* BUTTON */
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 25px;
+  background: #f5a623;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.about-button:hover {
+  background: #222;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .about-image {
+    max-width: 650px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 60px 6%;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .experience-box {
+    right: 0;
+    bottom: 15px;
+    padding: 18px 25px;
+  }
+
+  .experience-box h2 {
+    font-size: 32px;
+  }
+
+  .about-points {
+    grid-template-columns: 1fr;
+  }
+}

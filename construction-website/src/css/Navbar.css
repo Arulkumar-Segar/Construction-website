@@ -1,0 +1,162 @@
+/* TOP BAR */
+
+.topbar {
+  background: #171717;
+  color: #fff;
+  padding: 12px 7%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.topbar-left,
+.topbar-right {
+  display: flex;
+  gap: 25px;
+}
+
+.topbar span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #fff;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  color: #222;
+}
+
+.logo span {
+  color: #f5a623;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f5a623;
+}
+
+/* DROPDOWN */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown > a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 190px;
+  padding: 12px;
+  box-shadow: 0 5px 20px #0002;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+}
+
+/* BUTTON */
+
+.nav-button {
+  background: #f5a623;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 23px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* MOBILE MENU */
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .topbar-left {
+    flex-wrap: wrap;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+}
